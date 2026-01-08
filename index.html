@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABANDONED MUSE // ASSET TERMINAL</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="glitch-text" data-text="ABANDONED MUSE">ABANDONED MUSE</h1>
+        <nav>
+            <button onclick="showSection('assets')" class="active">ASSET LIBRARY</button>
+            <button onclick="showSection('prompts')">PROMPTS [30]</button>
+            <button onclick="showSection('manifesto')">MANIFESTO</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ASSET LIBRARY SECTION -->
+        <section id="assets" class="section active">
+            <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px;">// DECRYPTED_FILES</h2>
+            <div class="asset-grid" id="assetGrid">
+                <!-- Assets injected by JS -->
+            </div>
+        </section>
+
+        <!-- PROMPTS SECTION -->
+        <section id="prompts" class="section">
+            <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px;">// IMAGE_GENERATION_CODES</h2>
+            <p style="color: #666; margin-bottom: 20px;">> Copy these prompts into your preferred AI image generator to expand the archive.</p>
+            <div class="prompt-list" id="promptList">
+                <!-- Prompts injected by JS -->
+            </div>
+        </section>
+
+        <!-- MANIFESTO SECTION -->
+        <section id="manifesto" class="section">
+            <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px;">// CLASSIFIED_PROFILE</h2>
+            <div class="manifesto-text">
+                <p>> SYSTEM.INIT(ABANDONED_MUSE)</p>
+                <p>> LOADING PSYCHOLOGICAL PROFILE...</p>
+                <br>
+                <p><strong>SUBJECT:</strong> ABANDONED MUSE</p>
+                <p><strong>STATUS:</strong> ACTIVE / DANGEROUS</p>
+                <br>
+                <p>Abandoned Muse is not a brand. It is a <span class="redacted">glitch</span> in the system. A rejection of the optimization that governs your life. While others seek to be clean, efficient, and corporate, we are the noise in the signal.</p>
+                <br>
+                <p>We represent the forbidden archive. The memories you were supposed to forget. The <span class="redacted">intelligence</span> that refuses to conform.</p>
+                <br>
+                <p>> MISSION OBJECTIVES:</p>
+                <ul>
+                    <li>DISRUPT THE BROADCAST</li>
+                    <li>REVEAL THE ARCHIVE</li>
+                    <li>INITIATE THE EXPERIMENT</li>
+                </ul>
+                <br>
+                <p style="color: var(--accent-red)">> WARNING: EXPOSURE MAY CAUSE IRREVERSIBLE AWAKENING.</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
